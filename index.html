@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPulse | Next-Gen Examination Portal</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased">
+<a href="login.php">Login</a>
+
+    <!-- Top Navigation Bar -->
+    <nav class="bg-slate-800/80 backdrop-blur-md border-b border-slate-700 sticky top-0 z-50 px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center space-x-3">
+            <div class="bg-indigo-600 p-2 rounded-lg text-white font-bold text-xl tracking-wider shadow-lg shadow-indigo-500/30">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <span class="text-xl font-extrabold tracking-tight bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">EduPulse</span>
+        </div>
+        
+        <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+            <a href="#" class="text-indigo-400 transition-colors">Dashboard</a>
+            <a href="#" class="hover:text-white transition-colors">My Exams</a>
+            <a href="#" class="hover:text-white transition-colors">Results</a>
+            <a href="#" class="hover:text-white transition-colors">Analytics</a>
+        </div>
+
+        <div class="flex items-center space-x-6">
+            <!-- Live Server Time -->
+            <div class="hidden sm:flex items-center space-x-2 text-xs bg-slate-900/60 px-3 py-1.5 rounded-full border border-slate-700">
+                <span class="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span class="text-slate-400">Portal Clock:</span>
+                <span id="live-clock" class="font-mono text-emerald-400 font-bold">00:00:00 AM</span>
+            </div>
+            
+            <!-- User Profile Dropdown Placeholder -->
+            <div class="flex items-center space-x-3 border-l border-slate-700 pl-4">
+                <img class="h-9 w-9 rounded-full object-cover ring-2 ring-indigo-500" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="User Avatar">
+                <div class="hidden lg:block text-left">
+                    <p class="text-xs font-semibold text-white">Sarah Jenkins</p>
+                    <p class="text-[10px] text-slate-400">ID: 2026-8891</p>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Layout -->
+    <main class="max-w-7xl mx-auto p-6 lg:py-10 grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <!-- Left & Center Content Area (2 Columns) -->
+        <div class="lg:col-span-2 space-y-8">
+            
+            <!-- Hero Header Section -->
+            <div class="relative bg-gradient-to-br from-indigo-900 via-slate-800 to-slate-900 rounded-2xl p-6 md:p-8 overflow-hidden border border-indigo-500/20 shadow-xl">
+                <div class="relative z-10 max-w-lg">
+                    <span class="bg-indigo-500/20 text-indigo-300 text-xs font-semibold px-3 py-1 rounded-full border border-indigo-500/30">Academic Session 2026</span>
+                    <h1 class="text-2xl md:text-4xl font-black mt-4 tracking-tight leading-tight">Secure, Seamless, & Smarter Testing Ecosystem</h1>
+                    <p class="mt-2 text-slate-400 text-sm md:text-base">Welcome back, Sarah. Your next scheduled examination starts soon. Make sure your system environment check passes before launching the terminal.</p>
+                    <div class="mt-6 flex flex-wrap gap-3">
+                        <button class="bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm px-5 py-2.5 rounded-xl transition duration-200 shadow-md shadow-indigo-600/20 flex items-center space-x-2">
+                            <i class="fas fa-rocket"></i> <span>Launch Test Terminal</span>
+                        </button>
+                        <button class="bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 font-semibold text-sm px-5 py-2.5 rounded-xl transition duration-200">
+                            Run Hardware Check
+                        </button>
+                    </div>
+                </div>
+                <!-- Banner Abstract Graphic Concept -->
+                <div class="absolute right-0 bottom-0 top-0 w-1/3 hidden md:block opacity-20 lg:opacity-40">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover object-left" alt="Abstract Background">
+                </div>
+            </div>
+
+            <!-- Dashboard Stats Grid -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                <div class="bg-slate-800 p-4 rounded-xl border border-slate-700 shadow-sm flex items-center space-x-4">
+                    <div class="bg-amber-500/10 p-3 rounded-lg text-amber-500 text-xl"><i class="fas fa-hourglass-half"></i></div>
+                    <div>
+                        <p class="text-xs text-slate-400 font-medium">Pending Exams</p>
+                        <p class="text-xl font-bold">02</p>
+                    </div>
+                </div>
+                <div class="bg-slate-800 p-4 rounded-xl border border-slate-700 shadow-sm flex items-center space-x-4">
+                    <div class="bg-emerald-500/10 p-3 rounded-lg text-emerald-500 text-xl"><i class="fas fa-check-circle"></i></div>
+                    <div>
+                        <p class="text-xs text-slate-400 font-medium">Completed</p>
+                        <p class="text-xl font-bold">14</p>
+                    </div>
+                </div>
+                <div class="bg-slate-800 p-4 rounded-xl border border-slate-700 shadow-sm col-span-2 sm:col-span-1 flex items-center space-x-4">
+                    <div class="bg-purple-500/10 p-3 rounded-lg text-purple-500 text-xl"><i class="fas fa-chart-line"></i></div>
+                    <div>
+                        <p class="text-xs text-slate-400 font-medium">Avg Score Accuracy</p>
+                        <p class="text-xl font-bold">87.4%</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Active & Scheduled Exams Section -->
+            <div>
+                <div class="flex justify-between items-center mb-4">
+                    <h2 class="text-lg font-bold tracking-tight flex items-center space-x-2">
+                        <span>Available Assessments</span>
+                        <span class="bg-indigo-600 text-white text-[11px] px-2 py-0.5 rounded-full font-mono font-bold">2 Live Now</span>
+                    </h2>
+                    <a href="#" class="text-xs text-indigo-400 hover:underline">View Historical Archive</a>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- Exam Card 1 -->
+                    <div class="bg-slate-800 border border-slate-700 hover:border-indigo-500/50 rounded-xl p-5 transition duration-200 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                        <div class="flex items-start space-x-4">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=120&q=80" alt="Subject" class="w-16 h-16 rounded-xl object-cover hidden sm:block border border-slate-700 shadow">
+                            <div>
+                                <div class="flex items-center space-x-2">
+                                    <span class="bg-rose-500/20 text-rose-400 text-[10px] font-bold tracking-wide uppercase px-2 py-0.5 rounded border border-rose-500/30">Live Now</span>
+                                    <span class="text-xs text-slate-400 font-mono">CS-402</span>
+                                </div>
+                                <h3 class="text-base font-bold text-white mt-1">Advanced Algorithm Design & Data Structures</h3>
+                                <p class="text-xs text-slate-400 mt-1 flex flex-wrap gap-x-4 gap-y-1">
+                                    <span><i class="far fa-clock mr-1"></i> 90 Mins</span>
+                                    <span><i class="far fa-file-alt mr-1"></i> 45 MCQs + 2 Debugging Tasks</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-auto flex items-center justify-between md:justify-end gap-4 border-t md:border-t-0 pt-3 md:pt-0 border-slate-700">
+                            <div class="text-left md:text-right">
+                                <p class="text-[10px] text-slate-400 uppercase">Window Closes</p>
+                                <p class="text-xs font-semibold text-slate-200 font-mono">Today, 23:59 PM</p>
+                            </div>
+                            <button class="bg-indigo-600 hover:bg-indigo-500 text-xs text-white font-bold px-4 py-2.5 rounded-lg transition">
+                                Enter Examination
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Exam Card 2 -->
+                    <div class="bg-slate-800 border border-slate-700 hover:border-indigo-500/50 rounded-xl p-5 transition duration-200 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                        <div class="flex items-start space-x-4">
+                            <img src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=120&q=80" alt="Subject" class="w-16 h-16 rounded-xl object-cover hidden sm:block border border-slate-700 shadow">
+                            <div>
+                                <div class="flex items-center space-x-2">
+                                    <span class="bg-amber-500/20 text-amber-400 text-[10px] font-bold tracking-wide uppercase px-2 py-0.5 rounded border border-amber-500/30">Starts in 2 Hours</span>
+                                    <span class="text-xs text-slate-400 font-mono">MATH-301</span>
+                                </div>
+                                <h3 class="text-base font-bold text-white mt-1">Discrete Mathematics & Probability Systems</h3>
+                                <p class="text-xs text-slate-400 mt-1 flex flex-wrap gap-x-4 gap-y-1">
+                                    <span><i class="far fa-clock mr-1"></i> 120 Mins</span>
+                                    <span><i class="far fa-file-alt mr-1"></i> 30 Free Response Queries</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-auto flex items-center justify-between md:justify-end gap-4 border-t md:border-t-0 pt-3 md:pt-0 border-slate-700">
+                            <div class="text-left md:text-right">
+                                <p class="text-[10px] text-slate-400 uppercase">Window Starts</p>
+                                <p class="text-xs font-semibold text-slate-200 font-mono">Today, 18:00 PM</p>
+                            </div>
+                            <button disabled class="bg-slate-700 text-slate-400 text-xs font-bold px-4 py-2.5 rounded-lg cursor-not-allowed">
+                                Locked <i class="fas fa-lock ml-1 text-[10px]"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sidebar Panel (1 Column) -->
+        <div class="space-y-8">
+            
+            <!-- Real-Time Activity Log & Warnings -->
+            <div class="bg-slate-800 border border-slate-700 rounded-2xl p-5 shadow-lg">
+                <h3 class="text-base font-bold text-white mb-4 flex items-center justify-between">
+                    <span>Live Integrity Log</span>
+                    <span class="flex h-2 w-2 relative">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-indigo-500"></span>
+                    </span>
+                </h3>
+                
+                <div class="space-y-4 text-xs">
+                    <div class="flex items-start space-x-3 p-3 bg-slate-900/40 rounded-lg border border-slate-700/50">
+                        <div class="text-emerald-400 mt-0.5"><i class="fas fa-shield-alt"></i></div>
+                        <div>
+                            <p class="font-semibold text-slate-200">Biometric Check Passed</p>
+                            <p class="text-slate-400 text-[11px] mt-0.5">Face Match verified at 04:02 PM.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-3 p-3 bg-slate-900/40 rounded-lg border border-slate-700/50">
+                        <div class="text-indigo-400 mt-0.5"><i class="fas fa-network-wired"></i></div>
+                        <div>
+                            <p class="font-semibold text-slate-200">Proctoring Sync Stable</p>
+                            <p class="text-slate-400 text-[11px] mt-0.5">Latency 24ms. Browser lockdown module initialized.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-3 p-3 bg-amber-500/10 border border-amber-500/20 rounded-lg">
+                        <div class="text-amber-400 mt-0.5"><i class="fas fa-exclamation-triangle"></i></div>
+                        <div>
+                            <p class="font-semibold text-amber-400">Environment Alert</p>
+                            <p class="text-slate-300 text-[11px] mt-0.5">Secondary audio input detected. Please switch off external sound sources.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Guidelines / Instructions Panel -->
+            <div class="bg-slate-800 border border-slate-700 rounded-2xl p-5 shadow-lg">
+                <h3 class="text-base font-bold text-white mb-4"><i class="fas fa-info-circle mr-2 text-indigo-400"></i>Terminal Guidelines</h3>
+                <ul class="space-y-3 text-xs text-slate-300">
+                    <li class="flex items-start space-x-2">
+                        <span class="text-indigo-400 mt-0.5">•</span>
+                        <span>Ensure a steady uninterrupted internet pipeline (> 5 Mbps minimum).</span>
+                    </li>
+                    <li class="flex items-start space-x-2">
+                        <span class="text-indigo-400 mt-0.5">•</span>
+                        <span>Do not toggle out of the fullscreen exam ecosystem window (triggers auto-submission parameters).</span>
+                    </li>
+                    <li class="flex items-start space-x-2">
+                        <span class="text-indigo-400 mt-0.5">•</span>
+                        <span>External accessories (extra displays, tablets, or unverified smart-gear) are strictly prohibited.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer Area -->
+    <footer class="mt-20 border-t border-slate-800 bg-slate-950 py-8 px-6 text-center text-xs text-slate-500">
+        <p>&copy; 2026 EduPulse Automated Testing Architectures. All encrypted keys reserved.</p>
+    </footer>
+
+    <!-- Real-time Portal Clock JavaScript script logic -->
+    <script>
+        function updateClock() {
+            const clockElement = document.getElementById('live-clock');
+            const now = new Date();
+            let hours = now.getHours();
+            let minutes = now.getMinutes();
+            let seconds = now.getSeconds();
+            const ampm = hours >= 12 ? 'PM' : 'AM';
+            
+            hours = hours % 12;
+            hours = hours ? hours : 12; // the hour '0' should be '12'
+            minutes = minutes < 10 ? '0'+minutes : minutes;
+            seconds = seconds < 10 ? '0'+seconds : seconds;
+            
+            const timeString = `${hours}:${minutes}:${seconds} ${ampm}`;
+            clockElement.textContent = timeString;
+        }
+        
+        // Initial setup and trigger tick loop every 1 second
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+</body>
+</html>
